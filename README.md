@@ -12,6 +12,10 @@ A word association game built with **Godot 4.7.2** and **GDScript**. Read the ta
 
 *An Avançat question immediately after a correct selection.*
 
+## Video Demonstration
+
+[![Watch the Semantic Association gameplay demonstration on YouTube](https://i.ytimg.com/vi/qNzI6LHVXlg/hqdefault.jpg)](https://youtu.be/qNzI6LHVXlg)
+
 ## How to play
 
 1. Choose **Fàcil**, **Intermedi**, or **Avançat**. The first question appears automatically.
