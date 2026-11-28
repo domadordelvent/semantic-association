@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "as-001",
+    "target": "Metge",
+    "answers": [
+      "Hospital",
+      "Bicicleta",
+      "Muntanya",
+      "Finestra"
+    ],
+    "correct": "Hospital",
+    "difficulty": "Fàcil",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-002",
+    "target": "Forner",
+    "answers": [
+      "Fleca",
+      "Biblioteca",
+      "Estadi",
+      "Aeroport"
+    ],
+    "correct": "Fleca",
+    "difficulty": "Fàcil",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-003",
+    "target": "Mestre",
+    "answers": [
+      "Escola",
+      "Port",
+      "Granja",
+      "Mercat"
+    ],
+    "correct": "Escola",
+    "difficulty": "Fàcil",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-004",
+    "target": "Perruquer",
+    "answers": [
+      "Perruqueria",
+      "Piscina",
+      "Museu",
+      "Forn"
+    ],
+    "correct": "Perruqueria",
+    "difficulty": "Fàcil",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-005",
+    "target": "Bibliotecària",
+    "answers": [
+      "Biblioteca",
+      "Platja",
+      "Taller",
+      "Cinema"
+    ],
+    "correct": "Biblioteca",
+    "difficulty": "Fàcil",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-006",
+    "target": "Veterinària",
+    "answers": [
+      "Clínica veterinària",
+      "Teatre",
+      "Gimnàs",
+      "Estació"
+    ],
+    "correct": "Clínica veterinària",
+    "difficulty": "Fàcil",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-007",
+    "target": "Paraigua",
+    "answers": [
+      "Protegir de la pluja",
+      "Parar taula",
+      "Tallar paper",
+      "Escombrar el terra"
+    ],
+    "correct": "Protegir de la pluja",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-008",
+    "target": "Tisores",
+    "answers": [
+      "Retallar",
+      "Regar",
+      "Enganxar",
+      "Comptar"
+    ],
+    "correct": "Retallar",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-009",
+    "target": "Clau",
+    "answers": [
+      "Obrir un pany",
+      "Pintar una paret",
+      "Rentar plats",
+      "Escalfar aigua"
+    ],
+    "correct": "Obrir un pany",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-010",
+    "target": "Llanterna",
+    "answers": [
+      "Il·luminar",
+      "Refredar",
+      "Cosir",
+      "Pesar"
+    ],
+    "correct": "Il·luminar",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-011",
+    "target": "Rellotge",
+    "answers": [
+      "Saber l’hora",
+      "Guardar diners",
+      "Fer fotos",
+      "Escoltar música"
+    ],
+    "correct": "Saber l’hora",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-012",
+    "target": "Coixí",
+    "answers": [
+      "Recolzar el cap",
+      "Eixugar els plats",
+      "Embolicar un regal",
+      "Penjar la roba"
+    ],
+    "correct": "Recolzar el cap",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-013",
+    "target": "Raspall de dents",
+    "answers": [
+      "Raspallar-se les dents",
+      "Tallar-se les ungles",
+      "Pentinar-se",
+      "Cordar-se les sabates"
+    ],
+    "correct": "Raspallar-se les dents",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-014",
+    "target": "Regadora",
+    "answers": [
+      "Regar les plantes",
+      "Torrar pa",
+      "Afilar llapis",
+      "Planxar roba"
+    ],
+    "correct": "Regar les plantes",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-015",
+    "target": "Termòmetre",
+    "answers": [
+      "Mesurar la temperatura",
+      "Obrir finestres",
+      "Guardar joguines",
+      "Tallar verdures"
+    ],
+    "correct": "Mesurar la temperatura",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-016",
+    "target": "Martell",
+    "answers": [
+      "Clavar claus",
+      "Tallar cabells",
+      "Bullir aigua",
+      "Cosir botons"
+    ],
+    "correct": "Clavar claus",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-017",
+    "target": "Goma d’esborrar",
+    "answers": [
+      "Esborrar traços de llapis",
+      "Enganxar cartolines",
+      "Tancar una maleta",
+      "Mesurar una taula"
+    ],
+    "correct": "Esborrar traços de llapis",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-018",
+    "target": "Sabata",
+    "answers": [
+      "Peu",
+      "Mà",
+      "Nas",
+      "Esquena"
+    ],
+    "correct": "Peu",
+    "difficulty": "Fàcil",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-019",
+    "target": "Guant",
+    "answers": [
+      "Mà",
+      "Genoll",
+      "Espatlla",
+      "Orella"
+    ],
+    "correct": "Mà",
+    "difficulty": "Fàcil",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-020",
+    "target": "Colze",
+    "answers": [
+      "Braç",
+      "Cap",
+      "Cama",
+      "Panxa"
+    ],
+    "correct": "Braç",
+    "difficulty": "Fàcil",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-021",
+    "target": "Raïm",
+    "answers": [
+      "Vinya",
+      "Pineda",
+      "Garrofer",
+      "Roser"
+    ],
+    "correct": "Vinya",
+    "difficulty": "Fàcil",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-022",
+    "target": "Abella",
+    "answers": [
+      "Mel",
+      "Oli",
+      "Sal",
+      "Farina"
+    ],
+    "correct": "Mel",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-023",
+    "target": "Gallina",
+    "answers": [
+      "Ou",
+      "Sabó",
+      "Vidre",
+      "Sucre"
+    ],
+    "correct": "Ou",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-024",
+    "target": "Vaca",
+    "answers": [
+      "Llet",
+      "Pebre",
+      "Arròs",
+      "Cacau"
+    ],
+    "correct": "Llet",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-025",
+    "target": "Ovella",
+    "answers": [
+      "Llana",
+      "Sorra",
+      "Cera",
+      "Carbó"
+    ],
+    "correct": "Llana",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-026",
+    "target": "Tren",
+    "answers": [
+      "Via",
+      "Corriol",
+      "Riu",
+      "Camp"
+    ],
+    "correct": "Via",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-027",
+    "target": "Vaixell",
+    "answers": [
+      "Navegar",
+      "Pedalar",
+      "Patinar",
+      "Excavar"
+    ],
+    "correct": "Navegar",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-028",
+    "target": "Bicicleta",
+    "answers": [
+      "Pedals",
+      "Rems",
+      "Tecles",
+      "Cremallera"
+    ],
+    "correct": "Pedals",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-029",
+    "target": "Guitarra",
+    "answers": [
+      "Cordes",
+      "Pàgines",
+      "Pedres",
+      "Pètals"
+    ],
+    "correct": "Cordes",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-030",
+    "target": "Llibre",
+    "answers": [
+      "Llegir",
+      "Nedar",
+      "Saltar",
+      "Ballar"
+    ],
+    "correct": "Llegir",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-031",
+    "target": "Llit",
+    "answers": [
+      "Dormir",
+      "Pescar",
+      "Cantar",
+      "Córrer"
+    ],
+    "correct": "Dormir",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-032",
+    "target": "Tovallola",
+    "answers": [
+      "Eixugar",
+      "Congelar",
+      "Envernissar",
+      "Perforar"
+    ],
+    "correct": "Eixugar",
+    "difficulty": "Fàcil",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-033",
+    "target": "Cotxe",
+    "answers": [
+      "Volant",
+      "Matalàs",
+      "Cortina",
+      "Forquilla"
+    ],
+    "correct": "Volant",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-034",
+    "target": "Pany",
+    "answers": [
+      "Tancar amb clau",
+      "Ventilar una habitació",
+      "Parar el rellotge",
+      "Plegar un llençol"
+    ],
+    "correct": "Tancar amb clau",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-035",
+    "target": "Neu",
+    "answers": [
+      "Fred",
+      "Xafogor",
+      "Set",
+      "Calor intensa"
+    ],
+    "correct": "Fred",
+    "difficulty": "Fàcil",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-036",
+    "target": "Foc",
+    "answers": [
+      "Calor",
+      "Gel",
+      "Foscor",
+      "Silenci"
+    ],
+    "correct": "Calor",
+    "difficulty": "Fàcil",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-037",
+    "target": "Mullar",
+    "answers": [
+      "Humitejar",
+      "Eixugar",
+      "Plegar",
+      "Bufar"
+    ],
+    "correct": "Humitejar",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-038",
+    "target": "Content",
+    "answers": [
+      "Alegre",
+      "Espantat",
+      "Cansat",
+      "Enfadat"
+    ],
+    "correct": "Alegre",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-039",
+    "target": "Petit",
+    "answers": [
+      "Menut",
+      "Llarg",
+      "Fosc",
+      "Pesant"
+    ],
+    "correct": "Menut",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-040",
+    "target": "Ràpid",
+    "answers": [
+      "Veloç",
+      "Fi",
+      "Lent",
+      "Gruixut"
+    ],
+    "correct": "Veloç",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-041",
+    "target": "Començar",
+    "answers": [
+      "Iniciar",
+      "Acabar",
+      "Amagar",
+      "Mirar"
+    ],
+    "correct": "Iniciar",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-042",
+    "target": "Acabar",
+    "answers": [
+      "Finalitzar",
+      "Estrenar",
+      "Empènyer",
+      "Trucar"
+    ],
+    "correct": "Finalitzar",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-043",
+    "target": "Boníssim",
+    "answers": [
+      "Deliciós",
+      "Amargant",
+      "Buit",
+      "Llunyà"
+    ],
+    "correct": "Deliciós",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-044",
+    "target": "Cansat",
+    "answers": [
+      "Fatigat",
+      "Despert",
+      "Polit",
+      "Suau"
+    ],
+    "correct": "Fatigat",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-045",
+    "target": "Trist",
+    "answers": [
+      "Apenat",
+      "Entusiasmat",
+      "Distret",
+      "Satisfet"
+    ],
+    "correct": "Apenat",
+    "difficulty": "Fàcil",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-046",
+    "target": "Ull",
+    "answers": [
+      "Veure",
+      "Olorar",
+      "Tastar",
+      "Tocar"
+    ],
+    "correct": "Veure",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-047",
+    "target": "Nas",
+    "answers": [
+      "Olorar",
+      "Escoltar",
+      "Mirar",
+      "Agafar"
+    ],
+    "correct": "Olorar",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-048",
+    "target": "Orella",
+    "answers": [
+      "Sentir sons",
+      "Veure colors",
+      "Tastar aliments",
+      "Agafar objectes"
+    ],
+    "correct": "Sentir sons",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-049",
+    "target": "Gel",
+    "answers": [
+      "Aigua congelada",
+      "Sorra seca",
+      "Sucre fos",
+      "Llet calenta"
+    ],
+    "correct": "Aigua congelada",
+    "difficulty": "Fàcil",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-050",
+    "target": "Finestra",
+    "answers": [
+      "Deixar entrar llum",
+      "Escalfar menjar",
+      "Guardar monedes",
+      "Rentar roba"
+    ],
+    "correct": "Deixar entrar llum",
+    "difficulty": "Fàcil",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-051",
+    "target": "Brúixola",
+    "answers": [
+      "Orientació",
+      "Temperatura",
+      "Pes",
+      "Velocitat"
+    ],
+    "correct": "Orientació",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-052",
+    "target": "Cronòmetre",
+    "answers": [
+      "Mesurar intervals de temps",
+      "Mesurar distàncies",
+      "Mesurar la pressió",
+      "Mesurar el volum"
+    ],
+    "correct": "Mesurar intervals de temps",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-053",
+    "target": "Pluviòmetre",
+    "answers": [
+      "Mesurar la pluja",
+      "Mesurar el vent",
+      "Mesurar la humitat de l’aire",
+      "Mesurar la radiació solar"
+    ],
+    "correct": "Mesurar la pluja",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-054",
+    "target": "Microscopi",
+    "answers": [
+      "Ampliar la imatge d’una cèl·lula",
+      "Detectar sons",
+      "Mesurar el temps",
+      "Comptar passos"
+    ],
+    "correct": "Ampliar la imatge d’una cèl·lula",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-055",
+    "target": "Colador",
+    "answers": [
+      "Separar un sòlid d’un líquid",
+      "Triturar aliments",
+      "Escalfar brou",
+      "Pesar farina"
+    ],
+    "correct": "Separar un sòlid d’un líquid",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-056",
+    "target": "Embut",
+    "answers": [
+      "Abocar en un recipient de boca estreta",
+      "Esmolar un ganivet",
+      "Segellar una capsa",
+      "Obrir un pot"
+    ],
+    "correct": "Abocar en un recipient de boca estreta",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-057",
+    "target": "Anemòmetre",
+    "answers": [
+      "Mesurar la velocitat del vent",
+      "Mesurar la profunditat",
+      "Mesurar el cabal d’un riu",
+      "Mesurar la temperatura"
+    ],
+    "correct": "Mesurar la velocitat del vent",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-058",
+    "target": "Lupa",
+    "answers": [
+      "Ampliar la imatge d’un objecte petit",
+      "Mesurar la massa",
+      "Enregistrar so",
+      "Detectar el nord"
+    ],
+    "correct": "Ampliar la imatge d’un objecte petit",
+    "difficulty": "Intermedi",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-059",
+    "target": "Oftalmòloga",
+    "answers": [
+      "Consulta d’oftalmologia",
+      "Clínica dental",
+      "Laboratori de geologia",
+      "Estudi de ràdio"
+    ],
+    "correct": "Consulta d’oftalmologia",
+    "difficulty": "Intermedi",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-060",
+    "target": "Farmacèutic",
+    "answers": [
+      "Farmàcia",
+      "Papereria",
+      "Sabateria",
+      "Ferreteria"
+    ],
+    "correct": "Farmàcia",
+    "difficulty": "Intermedi",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-061",
+    "target": "Arxivera",
+    "answers": [
+      "Arxiu",
+      "Hivernacle",
+      "Carnisseria",
+      "Dàrsena"
+    ],
+    "correct": "Arxiu",
+    "difficulty": "Intermedi",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-062",
+    "target": "Bombera",
+    "answers": [
+      "Parc de bombers",
+      "Estudi d’arquitectura",
+      "Botiga de mobles",
+      "Consulta dental"
+    ],
+    "correct": "Parc de bombers",
+    "difficulty": "Intermedi",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-063",
+    "target": "Periodista",
+    "answers": [
+      "Redacció d’un diari",
+      "Magatzem de calçat",
+      "Pista de gel",
+      "Obrador de pa"
+    ],
+    "correct": "Redacció d’un diari",
+    "difficulty": "Intermedi",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-064",
+    "target": "Mecànic",
+    "answers": [
+      "Taller mecànic",
+      "Casal d’infants",
+      "Escola de música",
+      "Servei de correus"
+    ],
+    "correct": "Taller mecànic",
+    "difficulty": "Intermedi",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-065",
+    "target": "Marea",
+    "answers": [
+      "Atracció gravitatòria de la Lluna",
+      "Rotació de les aspes",
+      "Ombra d’un edifici",
+      "Desgast d’un pneumàtic"
+    ],
+    "correct": "Atracció gravitatòria de la Lluna",
+    "difficulty": "Intermedi",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-066",
+    "target": "Erosió",
+    "answers": [
+      "Desgast del terreny",
+      "Refredament de l’aire",
+      "Gir de la Terra",
+      "Augment de la llum"
+    ],
+    "correct": "Desgast del terreny",
+    "difficulty": "Intermedi",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-067",
+    "target": "Sequera",
+    "answers": [
+      "Manca prolongada de precipitacions",
+      "Excés d’aigua al sòl",
+      "Acumulació de neu",
+      "Augment del cabal"
+    ],
+    "correct": "Manca prolongada de precipitacions",
+    "difficulty": "Intermedi",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-068",
+    "target": "Congelació",
+    "answers": [
+      "Pas de líquid a sòlid",
+      "Pas de gas a líquid",
+      "Pas de sòlid a gas",
+      "Pas de sòlid a líquid"
+    ],
+    "correct": "Pas de líquid a sòlid",
+    "difficulty": "Intermedi",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-069",
+    "target": "Ebullició",
+    "answers": [
+      "Formació de bombolles de vapor",
+      "Formació de cristalls de gel",
+      "Dipòsit de sorra",
+      "Dissolució de sal"
+    ],
+    "correct": "Formació de bombolles de vapor",
+    "difficulty": "Intermedi",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-070",
+    "target": "Ombra",
+    "answers": [
+      "Llum interceptada",
+      "So reflectit",
+      "Aire comprimit",
+      "Aigua filtrada"
+    ],
+    "correct": "Llum interceptada",
+    "difficulty": "Intermedi",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-071",
+    "target": "Eco",
+    "answers": [
+      "Reflexió del so",
+      "Absorció del so",
+      "Emissió de llum",
+      "Conducció de calor"
+    ],
+    "correct": "Reflexió del so",
+    "difficulty": "Intermedi",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-072",
+    "target": "Memòria",
+    "answers": [
+      "Retenció de records",
+      "Producció de sons",
+      "Percepció de colors",
+      "Regulació de la temperatura"
+    ],
+    "correct": "Retenció de records",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-073",
+    "target": "Qüestió",
+    "answers": [
+      "Assumpte",
+      "Resposta",
+      "Conclusió",
+      "Exemple"
+    ],
+    "correct": "Assumpte",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-074",
+    "target": "Col·laboració",
+    "answers": [
+      "Cooperació",
+      "Rivalitat",
+      "Inspecció",
+      "Aïllament"
+    ],
+    "correct": "Cooperació",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-075",
+    "target": "Acollir",
+    "answers": [
+      "Rebre",
+      "Rebutjar",
+      "Repartir",
+      "Resoldre"
+    ],
+    "correct": "Rebre",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-076",
+    "target": "Aclarir",
+    "answers": [
+      "Esclarir",
+      "Ocultar",
+      "Esquinçar",
+      "Escurçar"
+    ],
+    "correct": "Esclarir",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-077",
+    "target": "Ajornar",
+    "answers": [
+      "Posposar",
+      "Avançar",
+      "Convocar",
+      "Encetar"
+    ],
+    "correct": "Posposar",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-078",
+    "target": "Validar",
+    "answers": [
+      "Donar per vàlid",
+      "Posar en dubte",
+      "Deixar a mitges",
+      "Tornar a copiar"
+    ],
+    "correct": "Donar per vàlid",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-079",
+    "target": "Assolir",
+    "answers": [
+      "Aconseguir",
+      "Assajar",
+      "Suggerir",
+      "Abandonar"
+    ],
+    "correct": "Aconseguir",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-080",
+    "target": "Esmentar",
+    "answers": [
+      "Mencionar",
+      "Argumentar",
+      "Discutir",
+      "Demostrar"
+    ],
+    "correct": "Mencionar",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-081",
+    "target": "Àpat",
+    "answers": [
+      "Menjada",
+      "Recepta",
+      "Vaixella",
+      "Parament"
+    ],
+    "correct": "Menjada",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-082",
+    "target": "Tria",
+    "answers": [
+      "Elecció",
+      "Llista",
+      "Recompte",
+      "Ordenació"
+    ],
+    "correct": "Elecció",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-083",
+    "target": "Esbós",
+    "answers": [
+      "Croquis",
+      "Marc",
+      "Peanya",
+      "Cartell"
+    ],
+    "correct": "Croquis",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-084",
+    "target": "Durador",
+    "answers": [
+      "Perdurable",
+      "Volàtil",
+      "Fràgil",
+      "Temporal"
+    ],
+    "correct": "Perdurable",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-085",
+    "target": "Insòlit",
+    "answers": [
+      "Inusual",
+      "Freqüent",
+      "Ordinari",
+      "Previsible"
+    ],
+    "correct": "Inusual",
+    "difficulty": "Intermedi",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-086",
+    "target": "Rebut",
+    "answers": [
+      "Justificant de pagament",
+      "Avís de reunió",
+      "Horari d’obertura",
+      "Manual d’ús"
+    ],
+    "correct": "Justificant de pagament",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-087",
+    "target": "Índex",
+    "answers": [
+      "Localització dels continguts",
+      "Resum de la trama",
+      "Disseny de la portada",
+      "Citació d’una frase"
+    ],
+    "correct": "Localització dels continguts",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-088",
+    "target": "Pròleg",
+    "answers": [
+      "Introducció a una obra",
+      "Registre de préstecs",
+      "Llista de preus",
+      "Correcció d’errades"
+    ],
+    "correct": "Introducció a una obra",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-089",
+    "target": "Pedrera",
+    "answers": [
+      "Extracció de pedra",
+      "Conreu d’hortalisses",
+      "Captura de peix",
+      "Fabricació de paper"
+    ],
+    "correct": "Extracció de pedra",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-090",
+    "target": "Hivernacle",
+    "answers": [
+      "Conreu en un espai protegit",
+      "Magatzem de combustible",
+      "Rentatge de vehicles",
+      "Recollida de paper"
+    ],
+    "correct": "Conreu en un espai protegit",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-091",
+    "target": "Mapa",
+    "answers": [
+      "Representació d’un territori",
+      "Registre de trucades",
+      "Pronòstic del temps",
+      "Descripció d’un personatge"
+    ],
+    "correct": "Representació d’un territori",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-092",
+    "target": "Partitura",
+    "answers": [
+      "Notació musical",
+      "Mesura del pols",
+      "Traducció simultània",
+      "Disseny d’un edifici"
+    ],
+    "correct": "Notació musical",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-093",
+    "target": "Diapasó",
+    "answers": [
+      "Afinació",
+      "Enquadernació",
+      "Il·luminació",
+      "Ventilació"
+    ],
+    "correct": "Afinació",
+    "difficulty": "Intermedi",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-094",
+    "target": "Llindar",
+    "answers": [
+      "Límit d’entrada",
+      "Centre de la sala",
+      "Alçada del sostre",
+      "Interior d’un calaix"
+    ],
+    "correct": "Límit d’entrada",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-095",
+    "target": "Arxipèlag",
+    "answers": [
+      "Conjunt d’illes",
+      "Conjunt de llacs",
+      "Cadena de muntanyes",
+      "Xarxa de camins"
+    ],
+    "correct": "Conjunt d’illes",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-096",
+    "target": "Eixam",
+    "answers": [
+      "Abelles",
+      "Llops",
+      "Sardines",
+      "Cavalls"
+    ],
+    "correct": "Abelles",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-097",
+    "target": "Mosaic",
+    "answers": [
+      "Tessel·les",
+      "Plegaments",
+      "Acords",
+      "Vinyetes"
+    ],
+    "correct": "Tessel·les",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-098",
+    "target": "Teulada",
+    "answers": [
+      "Coberta d’un edifici",
+      "Base d’un edifici",
+      "Interior d’un ascensor",
+      "Entrada d’un túnel"
+    ],
+    "correct": "Coberta d’un edifici",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-099",
+    "target": "Vèrtebra",
+    "answers": [
+      "Columna vertebral",
+      "Crani",
+      "Turmell",
+      "Mandíbula"
+    ],
+    "correct": "Columna vertebral",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-100",
+    "target": "Pseudònim",
+    "answers": [
+      "Nom fictici",
+      "Nom de pila",
+      "Cognom legal",
+      "Nom de carrer"
+    ],
+    "correct": "Nom fictici",
+    "difficulty": "Intermedi",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-101",
+    "target": "Resiliència",
+    "answers": [
+      "Adaptació",
+      "Obediència",
+      "Indiferència",
+      "Precisió"
+    ],
+    "correct": "Adaptació",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-102",
+    "target": "Intel·ligència",
+    "answers": [
+      "Capacitat de raonar",
+      "Capacitat de percebre olors",
+      "Capacitat de distingir colors",
+      "Capacitat de regular la suor"
+    ],
+    "correct": "Capacitat de raonar",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-103",
+    "target": "Dissonància",
+    "answers": [
+      "Discordança",
+      "Consonància",
+      "Regularitat",
+      "Continuïtat"
+    ],
+    "correct": "Discordança",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-104",
+    "target": "Anàleg",
+    "answers": [
+      "Semblant",
+      "Idèntic",
+      "Contrari",
+      "Aïllat"
+    ],
+    "correct": "Semblant",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-105",
+    "target": "Precarietat",
+    "answers": [
+      "Inestabilitat",
+      "Permanència",
+      "Regularitat",
+      "Consolidació"
+    ],
+    "correct": "Inestabilitat",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-106",
+    "target": "Versemblança",
+    "answers": [
+      "Aparença de veritat",
+      "Certesa demostrada",
+      "Impossibilitat lògica",
+      "Falsedat comprovada"
+    ],
+    "correct": "Aparença de veritat",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-107",
+    "target": "Ambivalència",
+    "answers": [
+      "Sentiments oposats simultanis",
+      "Absència de sentiments",
+      "Canvi successiu de tema",
+      "Coincidència de criteris"
+    ],
+    "correct": "Sentiments oposats simultanis",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-108",
+    "target": "Imparcialitat",
+    "answers": [
+      "Equanimitat",
+      "Favoritisme",
+      "Complicitat",
+      "Submissió"
+    ],
+    "correct": "Equanimitat",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-109",
+    "target": "Sol·licitud",
+    "answers": [
+      "Diligència",
+      "Negligència",
+      "Parsimònia",
+      "Indolència"
+    ],
+    "correct": "Diligència",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-110",
+    "target": "Lacònic",
+    "answers": [
+      "Concís",
+      "Prolix",
+      "Redundant",
+      "Verbós"
+    ],
+    "correct": "Concís",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-111",
+    "target": "Efímer",
+    "answers": [
+      "Fugaç",
+      "Recurrent",
+      "Perpetu",
+      "Durador"
+    ],
+    "correct": "Fugaç",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-112",
+    "target": "Inefable",
+    "answers": [
+      "Inexpressable",
+      "Inaudible",
+      "Inintel·ligible",
+      "Il·legible"
+    ],
+    "correct": "Inexpressable",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-113",
+    "target": "Inexorable",
+    "answers": [
+      "Implacable",
+      "Vacil·lant",
+      "Transigent",
+      "Indulgent"
+    ],
+    "correct": "Implacable",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-114",
+    "target": "Fútil",
+    "answers": [
+      "Insignificant",
+      "Primordial",
+      "Decisiu",
+      "Cabdal"
+    ],
+    "correct": "Insignificant",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-115",
+    "target": "Perspicaç",
+    "answers": [
+      "Sagaç",
+      "Crèdul",
+      "Ingenu",
+      "Indecís"
+    ],
+    "correct": "Sagaç",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-116",
+    "target": "Contumaç",
+    "answers": [
+      "Entossudit",
+      "Dòcil",
+      "Mutable",
+      "Vacil·lant"
+    ],
+    "correct": "Entossudit",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-117",
+    "target": "Probitat",
+    "answers": [
+      "Honradesa",
+      "Cortesia",
+      "Loquacitat",
+      "Timidesa"
+    ],
+    "correct": "Honradesa",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-118",
+    "target": "Ponderació",
+    "answers": [
+      "Mesura",
+      "Precipitació",
+      "Impetuositat",
+      "Exaltació"
+    ],
+    "correct": "Mesura",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-119",
+    "target": "Dilucidar",
+    "answers": [
+      "Esclarir",
+      "Embolicar",
+      "Enfosquir",
+      "Enterbolir"
+    ],
+    "correct": "Esclarir",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-120",
+    "target": "Eludir",
+    "answers": [
+      "Esquivar",
+      "Afrontar",
+      "Reclamar",
+      "Esbrinar"
+    ],
+    "correct": "Esquivar",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-121",
+    "target": "Dirimir",
+    "answers": [
+      "Resoldre una disputa",
+      "Suscitar un conflicte",
+      "Difondre un rumor",
+      "Exposar una sospita"
+    ],
+    "correct": "Resoldre una disputa",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-122",
+    "target": "Abrogar",
+    "answers": [
+      "Derogar",
+      "Ratificar",
+      "Prorrogar",
+      "Promulgar"
+    ],
+    "correct": "Derogar",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-123",
+    "target": "Eximir",
+    "answers": [
+      "Dispensar d’una obligació",
+      "Imposar una sanció",
+      "Encomanar una tasca",
+      "Fixar un termini"
+    ],
+    "correct": "Dispensar d’una obligació",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-124",
+    "target": "Discrepància",
+    "answers": [
+      "Desacord",
+      "Unanimitat",
+      "Afinitat",
+      "Aprovació"
+    ],
+    "correct": "Desacord",
+    "difficulty": "Avançat",
+    "category": "sinonímia"
+  },
+  {
+    "id": "as-125",
+    "target": "Axioma",
+    "answers": [
+      "Premissa admesa sense demostració",
+      "Conclusió d’una demostració",
+      "Exemple contrari a una regla",
+      "Hipòtesi refutada"
+    ],
+    "correct": "Premissa admesa sense demostració",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-126",
+    "target": "Tautologia",
+    "answers": [
+      "Veritat lògica per la seva forma",
+      "Contradicció lògica",
+      "Predicció empírica",
+      "Inferència causal"
+    ],
+    "correct": "Veritat lògica per la seva forma",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-127",
+    "target": "Sinècdoque",
+    "answers": [
+      "Designació del tot per la part",
+      "Exageració deliberada",
+      "Imitació d’un so",
+      "Repetició de sons inicials"
+    ],
+    "correct": "Designació del tot per la part",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-128",
+    "target": "Anàfora",
+    "answers": [
+      "Repetició a l’inici de frases",
+      "Atenuació d’una expressió",
+      "Inversió de l’ordre sintàctic",
+      "Omissió de conjuncions"
+    ],
+    "correct": "Repetició a l’inici de frases",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-129",
+    "target": "Hipèrbaton",
+    "answers": [
+      "Alteració de l’ordre habitual dels mots",
+      "Repetició del mateix mot",
+      "Atribució de qualitats humanes",
+      "Contraposició de dues idees"
+    ],
+    "correct": "Alteració de l’ordre habitual dels mots",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-130",
+    "target": "Oxímoron",
+    "answers": [
+      "Unió de mots de sentit oposat",
+      "Substitució per un mot menys ofensiu",
+      "Enumeració sense nexes",
+      "Ús d’una expressió exagerada"
+    ],
+    "correct": "Unió de mots de sentit oposat",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-131",
+    "target": "Homeòstasi",
+    "answers": [
+      "Regulació del medi intern",
+      "Intercanvi de fragments cromosòmics",
+      "Formació de noves espècies",
+      "Augment del nombre de cèl·lules"
+    ],
+    "correct": "Regulació del medi intern",
+    "difficulty": "Avançat",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-132",
+    "target": "Osmosi",
+    "answers": [
+      "Pas de dissolvent per una membrana semipermeable",
+      "Transformació de llum en electricitat",
+      "Pas de corrent per un metall",
+      "Fragmentació mecànica d’una roca"
+    ],
+    "correct": "Pas de dissolvent per una membrana semipermeable",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-133",
+    "target": "Sublimació",
+    "answers": [
+      "Pas directe de sòlid a gas",
+      "Pas directe de gas a sòlid",
+      "Pas de gas a líquid",
+      "Pas de líquid a sòlid"
+    ],
+    "correct": "Pas directe de sòlid a gas",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-134",
+    "target": "Refracció",
+    "answers": [
+      "Desviació de la llum en canviar de medi",
+      "Retorn de la llum en una superfície",
+      "Absorció completa de la llum",
+      "Emissió espontània de llum"
+    ],
+    "correct": "Desviació de la llum en canviar de medi",
+    "difficulty": "Avançat",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-135",
+    "target": "Capil·laritat",
+    "answers": [
+      "Ascens d’un líquid per un tub estret",
+      "Evaporació sobtada en un recipient",
+      "Expansió d’un gas en escalfar-lo",
+      "Separació per rotació ràpida"
+    ],
+    "correct": "Ascens d’un líquid per un tub estret",
+    "difficulty": "Avançat",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-136",
+    "target": "Cavitació",
+    "answers": [
+      "Formació de cavitats de vapor per baixa pressió",
+      "Formació de gel per refredament",
+      "Dissolució de minerals per acidesa",
+      "Formació de cristalls per evaporació"
+    ],
+    "correct": "Formació de cavitats de vapor per baixa pressió",
+    "difficulty": "Avançat",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-137",
+    "target": "Saponificació",
+    "answers": [
+      "Formació de sabó a partir de greixos",
+      "Formació d’òxid a partir de ferro",
+      "Formació de vinagre a partir de vi",
+      "Formació d’almívar a partir de sucre"
+    ],
+    "correct": "Formació de sabó a partir de greixos",
+    "difficulty": "Avançat",
+    "category": "causa i efecte"
+  },
+  {
+    "id": "as-138",
+    "target": "Electròlisi",
+    "answers": [
+      "Descomposició química per corrent elèctric",
+      "Separació per diferència de densitats",
+      "Retenció de partícules per un filtre",
+      "Separació per evaporació del dissolvent"
+    ],
+    "correct": "Descomposició química per corrent elèctric",
+    "difficulty": "Avançat",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-139",
+    "target": "Centrífuga",
+    "answers": [
+      "Separar components per rotació",
+      "Separar components per destil·lació",
+      "Analitzar components amb llum",
+      "Mesurar l’acidesa d’una mostra"
+    ],
+    "correct": "Separar components per rotació",
+    "difficulty": "Avançat",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-140",
+    "target": "Espectròmetre",
+    "answers": [
+      "Analitzar un espectre",
+      "Mesurar la viscositat",
+      "Mesurar la resistència mecànica",
+      "Determinar la humitat del sòl"
+    ],
+    "correct": "Analitzar un espectre",
+    "difficulty": "Avançat",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-141",
+    "target": "Sismògraf",
+    "answers": [
+      "Enregistrar moviments sísmics",
+      "Mesurar la salinitat",
+      "Enregistrar la humitat ambiental",
+      "Mesurar l’índex de refracció"
+    ],
+    "correct": "Enregistrar moviments sísmics",
+    "difficulty": "Avançat",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-142",
+    "target": "Piranòmetre",
+    "answers": [
+      "Mesurar la irradiància solar",
+      "Mesurar la pressió atmosfèrica",
+      "Mesurar la intensitat sonora",
+      "Mesurar la velocitat del vent"
+    ],
+    "correct": "Mesurar la irradiància solar",
+    "difficulty": "Avançat",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-143",
+    "target": "Armil·la",
+    "answers": [
+      "Representar cercles de l’esfera celeste",
+      "Registrar la pressió atmosfèrica",
+      "Detectar ones sísmiques",
+      "Determinar la densitat d’un fluid"
+    ],
+    "correct": "Representar cercles de l’esfera celeste",
+    "difficulty": "Avançat",
+    "category": "objecte i finalitat"
+  },
+  {
+    "id": "as-144",
+    "target": "Notària",
+    "answers": [
+      "Notaria",
+      "Registre meteorològic",
+      "Conservatori",
+      "Taller de gravat"
+    ],
+    "correct": "Notaria",
+    "difficulty": "Avançat",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-145",
+    "target": "Controlador aeri",
+    "answers": [
+      "Torre de control",
+      "Gabinet d’urbanisme",
+      "Centre de catalogació",
+      "Estudi cartogràfic"
+    ],
+    "correct": "Torre de control",
+    "difficulty": "Avançat",
+    "category": "professió i lloc de treball"
+  },
+  {
+    "id": "as-146",
+    "target": "Estiba",
+    "answers": [
+      "Distribució de la càrrega a bord",
+      "Traçat d’una ruta marítima",
+      "Manteniment del motor",
+      "Mesura de la fondària"
+    ],
+    "correct": "Distribució de la càrrega a bord",
+    "difficulty": "Avançat",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-147",
+    "target": "Interoperabilitat",
+    "answers": [
+      "Intercanvi operatiu entre sistemes",
+      "Xifrat de dades en repòs",
+      "Compressió d’imatges",
+      "Duplicació d’arxius"
+    ],
+    "correct": "Intercanvi operatiu entre sistemes",
+    "difficulty": "Avançat",
+    "category": "relació funcional"
+  },
+  {
+    "id": "as-148",
+    "target": "Reciprocitat",
+    "answers": [
+      "Correspondència mútua",
+      "Dependència unilateral",
+      "Imposició jeràrquica",
+      "Separació administrativa"
+    ],
+    "correct": "Correspondència mútua",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-149",
+    "target": "Subsidiarietat",
+    "answers": [
+      "Actuació de l’autoritat més propera que sigui competent",
+      "Centralització de totes les decisions",
+      "Rotació obligatòria de càrrecs",
+      "Uniformització de tots els procediments"
+    ],
+    "correct": "Actuació de l’autoritat més propera que sigui competent",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  },
+  {
+    "id": "as-150",
+    "target": "Sinergia",
+    "answers": [
+      "Efecte conjunt superior a la suma dels efectes individuals",
+      "Anul·lació mútua dels efectes",
+      "Alternança sense interacció",
+      "Igualtat dels efectes per separat"
+    ],
+    "correct": "Efecte conjunt superior a la suma dels efectes individuals",
+    "difficulty": "Avançat",
+    "category": "associació conceptual"
+  }
+]
