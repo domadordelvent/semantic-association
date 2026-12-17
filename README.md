@@ -1,20 +1,29 @@
 # Associació semàntica
 
-A word association game built with **Godot 4.7.2** and **GDScript**. Read the target word and choose its closest associate from four options. Use the game to practise semantic processing, vocabulary, verbal reasoning, and attention.
+**v1.0.0 · Godot 4.7.2 · GDScript · MIT**
 
-## Screenshots
+Choose the word related to the Catalan prompt. Connecting lines group the alternatives and feedback follows each choice.
 
-![An active question at the Fàcil difficulty level.](screenshots/gameplay-01.png)
+| Start screen | Exercise |
+| --- | --- |
+| ![Associació semàntica start screen](screenshots/cover.png) | ![Associació semàntica exercise](screenshots/exercise.png) |
 
-*An active question at the Fàcil difficulty level.*
+This exercise is part of a modular cognitive training platform. It runs independently and integrates with [Cognitive Games for Odoo 18](https://github.com/domadordelvent/odoo-cognitive-games). It is not a clinical diagnostic instrument. No claim of clinical efficacy is made.
 
-![An Avançat question immediately after a correct selection.](screenshots/gameplay-02.png)
+## Quick start
 
-*An Avançat question immediately after a correct selection.*
+Import `project.godot` in Godot 4.7.2 and press **F5**. For a fresh checkout from a terminal, run the following commands in the repository root.
 
-## Video Demonstration
+```sh
+godot --headless --editor --import
+godot --path .
+```
 
-[![Watch the Semantic Association gameplay demonstration on YouTube](https://i.ytimg.com/vi/qNzI6LHVXlg/hqdefault.jpg)](https://youtu.be/qNzI6LHVXlg)
+## Odoo integration
+
+Open **Cognitive Games → Play** in [18.0.8.0.0](https://github.com/domadordelvent/odoo-cognitive-games/releases/tag/18.0.8.0.0). The bundled Web export queues completed sessions for the signed-in user. **Results** retains the original JSON and **Statistics** supports longitudinal review. Retries reuse the session ID to prevent duplicates.
+
+![Associació semàntica running in Odoo](screenshots/odoo.png)
 
 ## How to play
 
@@ -61,32 +70,12 @@ Desktop results are saved as individual UTF-8 JSON files in `user://cognitive-re
 
 The export includes question counts, accuracy, score, mean reaction time, population standard deviation, session duration, and difficulty. The timer starts when the question and choices are first drawn and stops on selection. Reaction times and session duration are in milliseconds.
 
-In a standalone Web export, use **Baixa l’últim resultat** (Download the latest result) after restarting or changing difficulty. When the game is hosted through Cognitive Games Web, completed sessions appear in **Results**, where the site offers JSON export.
+In a standalone Web export, use **Baixa l’últim resultat** (Download the latest result) after restarting or changing difficulty.
 
 ## Catalan language support
 
 The game interface, instructions, vocabulary, and feedback are in Catalan. The bundled DejaVu Sans font and UTF-8 data preserve accented letters, the diaeresis, the cedilla, and the geminated L (`l·l`). The font license is included in `fonts/LICENSE.txt`.
 
-## Clinical disclaimer
-
-This game is intended for cognitive practice. It is not a validated clinical assessment tool and should not be used for diagnosis or clinical decision-making.
-
-## Odoo Integration
-
-Play inside [Cognitive Games for Odoo 18 Community](https://github.com/domadordelvent/odoo-cognitive-games) from **Cognitive Games → Play**. Completed sessions sync to the signed-in account and appear in **Results** and **Statistics**.
-
-![Game running inside Cognitive Games Play](screenshots/odoo/play.png)
-
-*Play shows the original game running inside Odoo 18 Community.*
-
-![Odoo Results showing fictional game sessions](screenshots/odoo/results.png)
-
-*Results lists fictional sessions and the metrics recorded by the game.*
-
-![Odoo Statistics showing score and average accuracy over time](screenshots/odoo/statistics.png)
-
-*Statistics shows the native charts for score and average accuracy side by side.*
-
 ## License
 
-The project code is licensed under the [MIT License](LICENSE). The bundled DejaVu Sans font is distributed under its [third-party license](fonts/LICENSE.txt).
+The game is released under the [MIT License](LICENSE). DejaVu Sans retains its [font license](fonts/LICENSE.txt). See the [Godot license and third-party notices](https://godotengine.org/license/).

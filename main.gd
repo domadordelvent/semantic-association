@@ -23,13 +23,23 @@ var high_scores := HighScores.new()
 var generation := 0
 var ready_for_answer := false
 
+const Presentation = preload("res://presentation/panel.gd")
+var cover := Presentation.new()
+
+const UI = preload("res://play/kit.gd")
+var scoreboard: Control
+var sequence_bar: Control
+
 func _ready() -> void:
 	Visuals.apply(self)
 	advance.timeout.connect(_present_question)
 	content.get_node("Pregunta").add_theme_stylebox_override("panel", Visuals.box("223340", "526779"))
 	for level in Vocabulary.LEVELS:
-		difficulty.add_item(level)
+		difficulty.add_icon_item(Presentation.LEVEL, level)
 	difficulty.select(0)
+	Presentation.decorate(difficulty)
+	restart.icon = Presentation.ARROW
+	download.icon = preload("res://presentation/arrow.svg")
 	for index in buttons.size():
 		buttons[index].pressed.connect(_answer.bind(index))
 	difficulty.item_selected.connect(_new_session)
@@ -48,8 +58,15 @@ func _ready() -> void:
 	game = GameState.new(pools)
 	if OS.has_feature("web"):
 		game.results.session_saved.connect(download.show)
+	_build_workspace()
 	get_tree().auto_accept_quit = false
-	_new_session(0)
+	cover.setup(self, "Associació semàntica", "Llegeix la paraula i tria la resposta que hi té més relació.", ["Llegeix","Relaciona","Tria"], _begin, Vocabulary.LEVELS, true)
+	$Centre.hide()
+
+func _begin():
+	difficulty.select(cover.selector.selected)
+	$Centre.show()
+	_new_session(difficulty.selected)
 
 func _notification(what: int) -> void:
 	if what != NOTIFICATION_WM_CLOSE_REQUEST:
@@ -65,8 +82,16 @@ func _notification(what: int) -> void:
 
 func _new_session(level: int) -> void:
 	advance.stop()
-	if game.total() > 0:
+	if game.total() > 0 and not game.results.finished:
+		generation += 1
+		ready_for_answer = false
 		_finish_session()
+		cover.selector.select(level)
+		$Centre.hide()
+		_update_rankings()
+		cover.best_scores = rankings.text
+		cover.summary(game.results.correct,game.results.incorrect,game.score(),game.mean_ms)
+		return
 	game.start(Vocabulary.LEVELS[level])
 	_update_counters()
 	_update_rankings()
@@ -77,6 +102,9 @@ func _present_question() -> void:
 	var question_generation := generation
 	ready_for_answer = false
 	game.next_question()
+	var pool_size: int = game.pools[game.difficulty].size()
+	UI.clear_feedback(feedback)
+	UI.rail(sequence_bar,pool_size-game.decks[game.difficulty].size(),pool_size,"Preguntes")
 	target.text = game.current.target
 	feedback.text = " "
 	for index in buttons.size():
@@ -98,6 +126,7 @@ func _answer(index: int) -> void:
 	var selected_us := Time.get_ticks_usec()
 	ready_for_answer = false
 	var success := game.answer(index, selected_us)
+	UI.feedback(feedback,success)
 	feedback.text = "Correcte!" if success else "Incorrecte"
 	for option in buttons.size():
 		var button: Button = buttons[option]
@@ -120,6 +149,7 @@ func _finish_session() -> bool:
 	return game.finish(Time.get_ticks_usec())
 
 func _update_counters() -> void:
+	UI.totals(scoreboard,game.results,game.score(),true)
 	counters.text = "Puntuació  %d     ·     Encerts  %d     ·     Errors  %d" % [
 		game.score(), game.results.correct, game.results.incorrect
 	]
@@ -137,3 +167,40 @@ func _toggle_sound() -> void:
 func _download_results() -> void:
 	var path: String = game.results.last_path
 	JavaScriptBridge.download_buffer(FileAccess.get_file_as_bytes(path), path.get_file(), "application/json")
+
+func _build_workspace():
+	content.add_theme_constant_override("separation",12)
+	var title: Label = content.get_node("Títol")
+	title.hide()
+	counters.hide()
+	content.get_node("Classificació").hide()
+	rankings.hide()
+	content.move_child(content.get_node("Controls"),-1)
+	content.get_node("Controls/Nivell").hide()
+	content.get_node("Controls").custom_minimum_size.y = 46
+	feedback.custom_minimum_size.y = 40
+	feedback.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	UI.header(content,title.text,"LLENGUATGE  /  RELACIONS")
+	scoreboard = UI.layer(content,62,1)
+	sequence_bar = UI.layer(content,30,2)
+	for b in buttons: UI.card(b)
+	var origin: PanelContainer = content.get_node("Pregunta")
+	origin.custom_minimum_size.y = 96
+	origin.add_theme_stylebox_override("panel",UI.box(Color("1d3d47"),Color("51857f"),18,4))
+	var answers: VBoxContainer = content.get_node("Respostes")
+	var margin := MarginContainer.new()
+	content.add_child(margin)
+	content.move_child(margin,answers.get_index())
+	answers.reparent(margin)
+	margin.add_theme_constant_override("margin_left",48)
+	for b in buttons:
+		b.custom_minimum_size.y = 57
+		b.draw.connect(_branch.bind(b))
+
+func _branch(b: Button):
+	var y := b.size.y/2
+	var end := y if b == buttons.back() else b.size.y+8
+	b.draw_line(Vector2(-26,0),Vector2(-26,end),Color("568b90"),2)
+	b.draw_line(Vector2(-26,y),Vector2(0,y),Color("568b90"),2)
+	b.draw_circle(Vector2(-26,y),5,UI.MINT)
+	if b == buttons.front(): b.draw_line(Vector2(-26,-12),Vector2(-26,0),Color("568b90"),2)
